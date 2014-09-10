@@ -1,7 +1,9 @@
 # Welcome to the BOINSO wiki!
 
-What is BOINSO.
+Berkley Open Infrastructure for Networking Satellite Operations 
+(this name was chosen in honor to the BOINC and the GENSO project)
 
+What is BOINSO.
 
 BOINSO is an attempt to create a [GENSO](https://en.wikipedia.org/wiki/Global_Educational_Network_for_Satellite_Operations) like strukture from scratch.
 
