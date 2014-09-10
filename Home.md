@@ -1,6 +1,7 @@
 # Welcome to the BOINSO wiki!
 
 Berkley Open Infrastructure for Networking Satellite Operations 
+
 (this name was chosen in honor to the BOINC and the GENSO project)
 
 What is BOINSO.
